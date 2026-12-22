@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrewDose — Calculadora y temporizador de café</title>
+  <style>
+    :root {
+      --bg: #F2EEE5;
+      --card: #FAF8F3;
+      --panel: #191715;
+      --panel-text: #F5F2EB;
+      --hairline: #DDD6C7;
+      --text: #191715;
+      --muted: #625B52;
+      --accent: #9B2C2C;
+      --brass: #C49237;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px 16px;
+    }
+    main {
+      width: 100%;
+      max-width: 680px;
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .hero {
+      background: var(--panel);
+      color: var(--panel-text);
+      padding: 36px 28px;
+      border-bottom: 1px solid #2E2A26;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(196, 146, 55, 0.55);
+      color: var(--brass);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 2.1rem;
+      letter-spacing: -0.03em;
+    }
+    .hero p {
+      margin: 0;
+      color: #D2CBC0;
+      line-height: 1.55;
+      font-size: 1rem;
+    }
+    .body {
+      padding: 24px 28px 28px;
+    }
+    .body p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 0.96rem;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    a.btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    a.btn-primary {
+      background: var(--accent);
+      color: #FAF8F3;
+    }
+    a.btn-secondary {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--hairline);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <div class="badge">com.brewdose.app</div>
+      <h1>BrewDose</h1>
+      <p>Calculadora de café de especialidad, temporizador guiado paso a paso, recetas y diario de catas — 100% offline para Android.</p>
+    </div>
+    <div class="body">
+      <p>Precision coffee brewing calculator, extraction timer, curated recipes, and tasting journal for V60, French Press, AeroPress, Chemex, Moka Pot, Espresso, and Cold Brew.</p>
+      <div class="links">
+        <a class="btn btn-primary" href="./privacy-policy.html">Política de Privacidad / Privacy Policy</a>
+        <a class="btn btn-secondary" href="./app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

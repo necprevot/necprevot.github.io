@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrewDose — Política de Privacidad / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #F2EEE5;
+      --card: #FAF8F3;
+      --surface: #DDD6C7;
+      --text: #191715;
+      --muted: #625B52;
+      --accent: #9B2C2C;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--surface);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--surface);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      color: var(--text);
+    }
+    .subtitle {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 4px 0 0;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      padding: 4px;
+      border-radius: 999px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    h2 {
+      font-size: 1.12rem;
+      margin-top: 22px;
+      color: var(--accent);
+    }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+    .notice {
+      background: var(--bg);
+      border-left: 4px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.94rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>BrewDose</h1>
+        <p class="subtitle">com.brewdose.app • Última actualización / Last updated: Diciembre 2026</p>
+      </div>
+      <div class="lang-toggle" role="tablist" aria-label="Language">
+        <button id="btn-es" class="lang-btn active" type="button" onclick="setLang('es')">Español</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <section id="lang-es">
+      <p class="notice">
+        <strong>Resumen rápido:</strong> BrewDose funciona sin cuentas de usuario. Tus recetas y diario de catas se guardan únicamente en tu propio dispositivo. Mostramos publicidad mediante <strong>Google AdMob</strong>.
+      </p>
+
+      <h2>1. Información que recopilamos</h2>
+      <p>
+        BrewDose no solicita registro, nombre, correo electrónico ni contraseñas. Todas las recetas personalizadas, preferencias (idioma, unidades, tema) y entradas del diario de catas se almacenan exclusivamente de forma local en tu dispositivo.
+      </p>
+
+      <h2>2. Publicidad y servicios de terceros (Google AdMob)</h2>
+      <p>
+        Para mantener la aplicación gratuita, BrewDose utiliza <strong>Google AdMob</strong> (Google LLC) para mostrar anuncios tipo banner, intersticiales y bonificados (recompensados).
+      </p>
+      <p>
+        Google AdMob puede recopilar y procesar automáticamente datos como el identificador de publicidad de Android (Advertising ID), dirección IP aproximada, información básica del dispositivo y métricas de interacción o rendimiento de los anuncios para mostrar publicidad relevante y prevenir fraudes.
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Cómo utiliza Google la información de apps asociadas</a></li>
+      </ul>
+
+      <h2>3. Consentimiento y opciones del usuario</h2>
+      <p>
+        En regiones donde aplica el RGPD (Espacio Económico Europeo y Reino Unido), BrewDose presenta el diálogo de consentimiento oficial de Google (User Messaging Platform) para elegir entre anuncios personalizados o no personalizados.
+      </p>
+      <p>
+        En cualquier momento puedes restablecer o desactivar la personalización de anuncios desde los ajustes de tu teléfono: <strong>Ajustes → Google → Anuncios</strong>.
+      </p>
+
+      <h2>4. Privacidad de menores</h2>
+      <p>
+        BrewDose no está dirigida a menores de 13 años y no recopila conscientemente información personal de niños.
+      </p>
+
+      <h2>5. Cambios en esta política</h2>
+      <p>
+        Podemos actualizar esta Política de Privacidad ocasionalmente. La versión vigente siempre estará disponible en esta página con su fecha de actualización.
+      </p>
+
+      <h2>6. Contacto</h2>
+      <p>
+        Si tienes preguntas sobre esta Política de Privacidad, escríbenos a:
+        <a href="mailto:necprevot.dev@gmail.com">necprevot.dev@gmail.com</a>
+      </p>
+    </section>
+
+    <section id="lang-en" class="hidden">
+      <p class="notice">
+        <strong>Quick summary:</strong> BrewDose requires no user account. Your recipes and tasting journal are stored exclusively on your own device. Ads are served via <strong>Google AdMob</strong>.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>
+        BrewDose does not require sign-up, name, email address, or passwords. All custom recipes, app preferences (language, units, theme), and tasting journal logs are stored locally on your device only.
+      </p>
+
+      <h2>2. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+      <p>
+        To keep the app free, BrewDose uses <strong>Google AdMob</strong> (Google LLC) to serve banner, interstitial, and rewarded ads.
+      </p>
+      <p>
+        Google AdMob may automatically collect and process device signals such as the Android Advertising ID, approximate IP address, basic device information, and ad performance/fraud-prevention metrics.
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from partner apps</a></li>
+      </ul>
+
+      <h2>3. Consent &amp; Your Choices</h2>
+      <p>
+        In regions subject to GDPR (EEA and UK), BrewDose displays Google's User Messaging Platform (UMP) consent prompt so you can manage personalized vs. non-personalized ad preferences.
+      </p>
+      <p>
+        You may also opt out of personalized advertising or reset your Advertising ID at any time in Android Settings: <strong>Settings → Google → Ads</strong>.
+      </p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        BrewDose is not directed to children under 13 and does not knowingly collect personal data from children.
+      </p>
+
+      <h2>5. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. The latest version will always be published on this page with its effective date.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy, contact us at:
+        <a href="necprevot.dev@gmail.com">necprevot.dev@gmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('lang-es').classList.toggle('hidden', lang !== 'es');
+      document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
